@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix MedFlow Tashkent",
+  "description": "Toshkent bo’yicha avtomatlashtirilgan dori ombori va yetkazib berish simulyatsiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
